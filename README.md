@@ -64,6 +64,8 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 
 *Outils utilisés (ChatGPT, Claude, Copilot…), ce que vous leur avez demandé, pour quelle partie, et ce que vous avez gardé ou modifié. Si vous n'en avez pas utilisé, écrivez-le.*
 
+Claude : explication de l'énoncé, aide à la mise en place du dépôt, et rédaction d'un premier jet de la partie 0 (origine, unité d'observation, questions de départ, dictionnaire des variables) et du choix `JEU`. Claude a aussi rédigé le code et les justifications de la partie 1 (préparation), puis refait ces deux parties pour le jeu `aeroports`.
+
 ## Sources
 
 - Données : *la citation donnée en bas de la fiche du jeu*
