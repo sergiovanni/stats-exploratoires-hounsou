@@ -52,6 +52,7 @@ J'ai réalisé le travail seul
 
 J'ai utilisé Claude (assistant IA) pour m'aider à décortiquer l'énoncé et à poser les bases du dépôt.
 Il a rédigé un premier jet de la partie 0 (origine des données, unité d'observation, questions de départ, dictionnaire des variables) et pour le chiox du JEU je l'ai fait moi même.
+Il m'a aussi proposé du code et des corrections (parties 1 à 4), ainsi que les textes d'interprétation,
 En ce qui concerne les codes de la partie 1, ils ont été corrigé au fur et à mesure.
 
 ## Sources
